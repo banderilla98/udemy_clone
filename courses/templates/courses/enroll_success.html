@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="container text-center">
+    <div class="alert alert-success mt-5">
+        <h3>Successfully enrolled in {{ course.title }}!</h3>
+        <p>You can now access all course materials.</p>
+        <a href="{% url 'home' %}" class="btn btn-primary">Go to Dashboard</a>
+    </div>
+</div>
+{% endblock %}
